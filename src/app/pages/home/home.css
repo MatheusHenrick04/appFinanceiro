@@ -1,0 +1,41 @@
+.head-h {
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+
+  .h2-h {
+    align-items: center;
+    padding: 5px 20px;
+    border: none;
+    cursor: pointer;
+    background-color: red;
+  }
+
+  .h2-h:hover {
+    background-color: blueviolet;
+  }
+
+  .h2-h:active {
+    transform: scale(.93);
+  }
+
+  .button-h {
+    gap: 10px;
+    display: flex;
+    align-items: center;
+
+    button {
+      background-color: red;
+      border: none;
+      padding: 5px 10px;
+    }
+    button:hover{background-color: blueviolet;}
+    button:active{transform: scale(.93);}
+  }
+
+
+
+
+}
