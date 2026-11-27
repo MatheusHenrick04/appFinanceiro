@@ -1,9 +1,9 @@
 <header class="head-l">
-    <button class="h2-l"><b>Financ</b></button>
+    <button class="h2-l" type="button" id="botaoHome"><b>Financ</b></button>
 
     <div class="button-l">
-        <button>Login</button>
-        <button>Cadastrar</button>
+        <button id="botaoLogin" type="button">Login</button>
+        <button id="botaoCadastrar" type="button">Cadastrar</button>
     </div>
 </header>
 
@@ -19,19 +19,23 @@
         <div class="div-l-c">
             <h1>BEM-VINDO</h1>
 
-            <div class="d-l-Email-password">
-
+            <form class="d-l-Email-password" (ngSubmit)="fazerLogin()">
                 <div class="div-input-l">
                     <label for="email">E-mail:</label>
-                    <input id="email" type="email" placeholder="email@email.com">
-                </div>
-                <div class="div-input-l">
-                    <label for="password">Senha:</label>
-                    <input id="password" type="password" placeholder="••••••••">
+                    <input type="email" id="email" name="email" [(ngModel)]="email" placeholder="email@email.com">
                 </div>
 
-                <button>Entrar</button>
-            </div>
+                <div class="div-input-l">
+                    <label for="password">Senha:</label>
+                    <input type="password" id="password" name="password" [(ngModel)]="password" placeholder="••••••••">
+                </div>
+
+                @if (mensagem) {
+                <p class="erro-l">{{ mensagem }}</p>
+                }
+
+                <button type="submit">Entrar</button>
+            </form>
 
             <div class="d-botton-c">
                 <p>Não possui uma conta: </p>
